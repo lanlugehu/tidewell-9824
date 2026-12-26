@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081d27"><title>潮井 · TIDEWELL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="wave" viewBox="0 0 40 40"><path d="M6 21V15a14 14 0 0 1 28 0v6M11 18v-3a9 9 0 0 1 18 0v3M3 23q4-4 8 0t9 0t9 0t8 0M3 29q4-4 8 0t9 0t9 0t8 0M10 36h20"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v8m0 6v8M1 12h8m6 0h8M4.5 4.5l5.8 5.8m3.4 3.4l5.8 5.8M4.5 19.5l5.8-5.8m3.4-3.4l5.8-5.8"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8Z" fill="currentColor" stroke-width="1.4"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="4"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M4 6v6h6M4 12a8 8 0 1 1 2 5"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" stroke-width="3"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 12l7-7 7 7M12 6v14" stroke-width="2.6"/></symbol>
+<symbol id="demo" viewBox="0 0 24 24"><path d="M3 5h18v14H3Z"/><path d="M10 9l5 3-5 3Z" fill="currentColor"/></symbol>
+</defs></svg>
+<main class="cabinet" data-state="ready">
+<section class="desk" aria-label="游戏仪表">
+ <header class="mast"><div class="brand"><svg class="logo"><use href="#wave"/></svg><span>TIDEWELL</span></div>
+ <div class="tools"><button id="snap" aria-label="保存游戏画面" title="保存游戏画面"><svg><use href="#camera"/></svg></button><button id="lang" aria-label="Switch to English">EN</button></div></header>
+ <div class="intro"><h1 data-t="title">潮井</h1><p data-t="intro">借金色浮台向上跳，靠近铜轮关闭两道水闸，再从发光的井口逃离。</p></div>
+ <div class="meters">
+  <div class="valves">
+   <div class="valve" id="valveA"><svg><use href="#gear"/></svg><div><b data-t="a">水闸 A</b><span>待关闭</span></div></div>
+   <div class="valve" id="valveB"><svg><use href="#gear"/></svg><div><b data-t="b">水闸 B</b><span>待关闭</span></div></div>
+  </div>
+  <div class="readouts">
+    <div><span data-t="climb">攀升</span><strong id="alt">0.0 m</strong></div>
+    <div><span data-t="time">用时</span><strong id="clock">00:00</strong></div>
+    <div><span data-t="drops">落水</span><strong id="fails">0</strong></div>
+  </div>
+  <div class="trail" aria-hidden="true"><i id="progress"></i><b></b><b></b></div>
+ </div>
+ <div class="commands">
+   <div class="actions"><button id="mainBtn" class="primary"><svg><use href="#play"/></svg><span>开始攀登</span></button>
+    <button id="demoBtn" class="secondary"><svg><use href="#demo"/></svg><span>通关演示</span></button>
+    <button id="reset" class="secondary square" aria-label="重新开始" title="重新开始"><svg><use href="#restart"/></svg></button></div>
+   <div class="keys"><div><kbd>←</kbd><kbd>→</kbd><span data-t="move">移动</span></div><div><kbd>Space</kbd><span data-t="jump">跳跃</span></div><div><kbd>P</kbd><span data-t="pause">暂停</span></div></div>
+ </div>
+ <div class="fieldnote"><svg><use href="#wave"/></svg><span data-t="tip">落水后会回到最近落脚的干台，已关的闸会保留。</span></div>
+</section>
+<section class="stage" aria-label="潮井游戏区">
+ <div class="glass">
+   <canvas width="960" height="1280" tabindex="0" aria-label="竖井平台跳跃。左右移动，空格跳跃，P 暂停。">需要支持 Canvas 的浏览器。</canvas>
+   <div id="demoTag" hidden>演示中 · 按键接手</div>
+   <div id="notice" role="status" aria-live="polite" hidden></div>
+   <button class="return" id="backGate" hidden>返回未关的水闸</button>
+   <div id="overlay" hidden><div class="paper">
+     <svg><use href="#wave"/></svg><h2 id="modalTitle"></h2><p id="modalText"></p>
+     <button class="primary" id="modalBtn"></button></div></div>
+ </div>
+ <div class="touch" aria-label="触屏操作">
+  <button data-key="1" aria-label="向左移动"><svg><use href="#left"/></svg></button>
+  <button data-key="2" aria-label="向右移动"><svg class="mirror"><use href="#left"/></svg></button>
+  <button data-key="4" class="leap" aria-label="跳跃"><svg><use href="#up"/></svg><span data-t="jump">跳跃</span></button>
+ </div>
+</section>
+</main>
+<script src="level.js"></script><script src="lift.js"></script><script src="engine.js"></script>
+<script src="replay.js"></script><script src="art.js"></script><script src="main.js"></script>
+</body></html>

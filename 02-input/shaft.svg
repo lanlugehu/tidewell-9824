@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1960" viewBox="0 0 1024 1960" role="img" aria-labelledby="title desc"><title id="title">潮井 · 竖井剖面</title><desc id="desc">从井底旗台到井口拱门的 17 座平台和 3 座升降台行程。A 位于左侧第 4 台，B 位于右侧第 10 台。</desc><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#32626a" stroke-width="1" opacity=".6"/></pattern></defs><g font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif"><rect x="0" y="0" width="1024" height="1960" rx="0" fill="#092634"/>
+<path d="M44 41L980 41" fill="none" stroke="#92dfca" stroke-width="3" stroke-dasharray="none"/>
+<text x="46" y="83" font-size="18" font-weight="700" text-anchor="start" fill="#92dfca">T I D E W E L L    /    0 0 9 9 5</text>
+<text x="46" y="148" font-size="46" font-weight="800" text-anchor="start" fill="#f3efda">潮井 · 竖井剖面</text>
+<text x="978" y="144" font-size="18" font-weight="600" text-anchor="end" fill="#89adae">01    /    SHAFT SECTION</text>
+<g transform="translate(95 203)">
+<rect x="0" y="0" width="480" height="1632" rx="6" fill="#103842"/>
+<rect x="0" y="0" width="480" height="1632" rx="0" fill="url(#grid)"/>
+<path d="M28 0L28 1632" fill="none" stroke="#719899" stroke-width="3" stroke-dasharray="none"/>
+<path d="M452 0L452 1632" fill="none" stroke="#719899" stroke-width="3" stroke-dasharray="none"/>
+<path d="M16 0L28 0" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="5" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">0</text>
+<path d="M16 40L28 40" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 80L28 80" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 120L28 120" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 160L28 160" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 200L28 200" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="205" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">200</text>
+<path d="M16 240L28 240" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 280L28 280" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 320L28 320" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 360L28 360" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 400L28 400" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="405" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">400</text>
+<path d="M16 440L28 440" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 480L28 480" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 520L28 520" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 560L28 560" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 600L28 600" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="605" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">600</text>
+<path d="M16 640L28 640" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 680L28 680" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 720L28 720" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 760L28 760" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 800L28 800" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="805" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">800</text>
+<path d="M16 840L28 840" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 880L28 880" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 920L28 920" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 960L28 960" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1000L28 1000" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="1005" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">1000</text>
+<path d="M16 1040L28 1040" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1080L28 1080" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1120L28 1120" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1160L28 1160" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1200L28 1200" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="1205" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">1200</text>
+<path d="M16 1240L28 1240" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1280L28 1280" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1320L28 1320" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1360L28 1360" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1400L28 1400" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="1405" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">1400</text>
+<path d="M16 1440L28 1440" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1480L28 1480" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1520L28 1520" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1560L28 1560" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M16 1600L28 1600" fill="none" stroke="#89adae" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="-6" y="1605" font-size="15" font-weight="500" text-anchor="end" fill="#89adae">1600</text>
+<polyline points="121,1502 268,1424 387,1348 234,1250 94,1152 264,1076 378,1000 224,871.0312149372193 106.5,808 238,736 390,656 250,582 108,502 229.5,352 378,224 227.5,145 96,74" stroke="#90dbcb" stroke-width="2" stroke-dasharray="5 8" opacity=".54" fill="none"/>
+<rect x="52" y="1510" width="138" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="52" y="1510" width="138" height="4" rx="1" fill="#92dfca"/>
+<text x="200" y="1521" font-size="16" font-weight="700" text-anchor="start" fill="#92dfca">00</text>
+<path d="M108 1466L108 1510" fill="none" stroke="#ffc669" stroke-width="3" stroke-dasharray="none"/>
+<path d="M108 1465 l34 8 -34 10Z" fill="#ffae56"/>
+<rect x="212" y="1432" width="112" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="212" y="1432" width="112" height="4" rx="1" fill="#92dfca"/>
+<text x="202" y="1443" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">01</text>
+<rect x="336" y="1356" width="102" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="336" y="1356" width="102" height="4" rx="1" fill="#92dfca"/>
+<text x="326" y="1367" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">02</text>
+<path d="M193 1228L193 1288" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="193" cy="1228" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="193" cy="1288" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M275 1228L275 1288" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="275" cy="1228" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="275" cy="1288" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M181 1228L287 1228" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M181 1288L287 1288" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="181" y="1258" width="106" height="14" rx="4" fill="#9a622f"/>
+<rect x="181" y="1258" width="106" height="4" rx="1" fill="#ffc669"/>
+<text x="171" y="1269" font-size="16" font-weight="700" text-anchor="end" fill="#ffc669">03</text>
+<rect x="50" y="1160" width="116" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="50" y="1160" width="116" height="4" rx="1" fill="#ffc669"/>
+<text x="176" y="1171" font-size="16" font-weight="700" text-anchor="start" fill="#ffc669">04</text>
+<circle cx="94" cy="1134" r="19" fill="#092634" stroke="#ffc669" stroke-width="3"/>
+<path d="M76 1134L112 1134" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<path d="M85 1118.4115427318802L103 1149.5884572681198" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<path d="M103 1118.4115427318802L85 1149.5884572681198" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="94" cy="1134" r="4" fill="#ffc669" stroke="#092634" stroke-width="1"/>
+<text x="94" y="1105" font-size="19" font-weight="800" text-anchor="middle" fill="#ffc669">A</text>
+<rect x="208" y="1084" width="112" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="208" y="1084" width="112" height="4" rx="1" fill="#92dfca"/>
+<text x="198" y="1095" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">05</text>
+<rect x="322" y="1008" width="112" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="322" y="1008" width="112" height="4" rx="1" fill="#92dfca"/>
+<text x="312" y="1019" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">06</text>
+<path d="M182 879L182 941" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="182" cy="879" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="182" cy="941" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M266 879L266 941" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="266" cy="879" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="266" cy="941" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M170 879L278 879" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M170 941L278 941" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="170" y="879.0312149372193" width="108" height="14" rx="4" fill="#9a622f"/>
+<rect x="170" y="879.0312149372193" width="108" height="4" rx="1" fill="#ffc669"/>
+<text x="160" y="890.0312149372193" font-size="16" font-weight="700" text-anchor="end" fill="#ffc669">07</text>
+<rect x="50" y="816" width="113" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="50" y="816" width="113" height="4" rx="1" fill="#92dfca"/>
+<text x="173" y="827" font-size="16" font-weight="700" text-anchor="start" fill="#92dfca">08</text>
+<rect x="188" y="744" width="100" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="188" y="744" width="100" height="4" rx="1" fill="#92dfca"/>
+<text x="178" y="755" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">09</text>
+<rect x="324" y="664" width="108" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="324" y="664" width="108" height="4" rx="1" fill="#ffc669"/>
+<text x="314" y="675" font-size="16" font-weight="700" text-anchor="end" fill="#ffc669">10</text>
+<circle cx="390" cy="638" r="19" fill="#092634" stroke="#ffc669" stroke-width="3"/>
+<path d="M372 638L408 638" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<path d="M381 622.4115427318801L399 653.5884572681199" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<path d="M399 622.4115427318801L381 653.5884572681199" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="390" cy="638" r="4" fill="#ffc669" stroke="#092634" stroke-width="1"/>
+<text x="390" y="609" font-size="19" font-weight="800" text-anchor="middle" fill="#ffc669">B</text>
+<rect x="200" y="590" width="100" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="200" y="590" width="100" height="4" rx="1" fill="#92dfca"/>
+<text x="190" y="601" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">11</text>
+<rect x="48" y="510" width="120" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="48" y="510" width="120" height="4" rx="1" fill="#92dfca"/>
+<text x="178" y="521" font-size="16" font-weight="700" text-anchor="start" fill="#92dfca">12</text>
+<path d="M188 312L188 408" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="188" cy="312" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="188" cy="408" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M271 312L271 408" fill="none" stroke="#ffc669" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="271" cy="312" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<circle cx="271" cy="408" r="4" fill="#092634" stroke="#ffc669" stroke-width="1.8"/>
+<path d="M176 312L283 312" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M176 408L283 408" fill="none" stroke="#ffc669" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="176" y="360" width="107" height="14" rx="4" fill="#9a622f"/>
+<rect x="176" y="360" width="107" height="4" rx="1" fill="#ffc669"/>
+<text x="166" y="371" font-size="16" font-weight="700" text-anchor="end" fill="#ffc669">13</text>
+<rect x="322" y="232" width="112" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="322" y="232" width="112" height="4" rx="1" fill="#92dfca"/>
+<text x="312" y="243" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">14</text>
+<rect x="174" y="153" width="107" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="174" y="153" width="107" height="4" rx="1" fill="#92dfca"/>
+<text x="164" y="164" font-size="16" font-weight="700" text-anchor="end" fill="#92dfca">15</text>
+<rect x="45" y="82" width="123" height="14" rx="4" fill="#2b5a5f"/>
+<rect x="45" y="82" width="123" height="4" rx="1" fill="#92dfca"/>
+<text x="178" y="93" font-size="16" font-weight="700" text-anchor="start" fill="#92dfca">16</text>
+<path d="M69 82V53a27 27 0 0 1 54 0v29" fill="#a56e38" stroke="#ffe3a5" stroke-width="4"/>
+<text x="96" y="66" font-size="29" font-weight="800" text-anchor="middle" fill="#f3efda">↑</text>
+<rect x="28" y="1591" width="424" height="41" rx="0" fill="#187b7b"/>
+<path d="M28 1591L452 1591" fill="none" stroke="#92dfca" stroke-width="3" stroke-dasharray="none"/>
+<text x="240" y="1617" font-size="16" font-weight="600" text-anchor="middle" fill="#f3efda">初始潮位   1591</text>
+</g>
+<rect x="613" y="203" width="367" height="193" rx="13" fill="#0c313c"/>
+<text x="637" y="242" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">16   /   EXIT</text>
+<text x="637" y="282" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">井口拱门</text>
+<text x="637" y="322" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">落在 16 号台，距 x=96 ≤ 27。</text>
+<text x="637" y="354" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">A、B 都已关闭时才允许离开。</text>
+<rect x="613" y="442" width="367" height="272" rx="13" fill="#0c313c"/>
+<text x="637" y="481" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">13   /   LIFT</text>
+<text x="637" y="521" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">最长行程 · 96 px</text>
+<text x="637" y="561" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">台面 y = 360 − 48 sin(πt / 2)</text>
+<text x="637" y="593" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">低位 y=408 时从 12 号台登台。</text>
+<text x="637" y="625" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">乘台上升，再向右跳。</text>
+<text x="637" y="657" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">虚线标出行程的两个端点。</text>
+<text x="637" y="689" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">图中浮台位置取第 0 步。</text>
+<rect x="613" y="776" width="367" height="208" rx="13" fill="#0c313c"/>
+<text x="637" y="815" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">10   /   VALVE B</text>
+<text x="637" y="855" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">右侧泵房</text>
+<text x="637" y="895" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">轮心 x=390，台面 y=664。</text>
+<text x="637" y="927" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">踏实后走近铜轮，关闸降水。</text>
+<text x="637" y="959" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">回到此处时从铜轮左边出发。</text>
+<rect x="613" y="1032" width="367" height="202" rx="13" fill="#0c313c"/>
+<text x="637" y="1071" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">07   /   LIFT</text>
+<text x="637" y="1111" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">错相升降台</text>
+<text x="637" y="1151" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">振幅 31 px，周期 420 步。</text>
+<text x="637" y="1183" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">起始相位偏移 102 步。</text>
+<text x="637" y="1215" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">回落时找准落脚点。</text>
+<rect x="613" y="1281" width="367" height="195" rx="13" fill="#0c313c"/>
+<text x="637" y="1320" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">04   /   VALVE A</text>
+<text x="637" y="1360" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">左侧泵房</text>
+<text x="637" y="1400" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">轮心 x=94，台面 y=1160。</text>
+<text x="637" y="1432" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">铜轮左右 26 px 均可触发。</text>
+<text x="637" y="1464" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">从右边返回时需要再向左走。</text>
+<rect x="613" y="1541" width="367" height="294" rx="13" fill="#0c313c"/>
+<text x="637" y="1580" font-size="15" font-weight="700" text-anchor="start" fill="#92dfca">00   /   START</text>
+<text x="637" y="1620" font-size="25" font-weight="800" text-anchor="start" fill="#f3efda">井底入场</text>
+<text x="637" y="1660" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">旗杆处脚底 (108,1510)。</text>
+<text x="637" y="1692" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">水平井道 x=28 至 452。</text>
+<text x="637" y="1724" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">坐标原点在上方，y 向下增加。</text>
+<text x="637" y="1756" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">每格 40 px，100 px 对应 1 m。</text>
+<text x="637" y="1788" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">折线仅指示攀升顺序。</text>
+<text x="637" y="1820" font-size="17" font-weight="500" text-anchor="start" fill="#bed7d2">各平台的精确顶边见 level.json。</text>
+<path d="M44 1881L980 1881" fill="none" stroke="#366168" stroke-width="1" stroke-dasharray="none"/>
+<text x="46" y="1921" font-size="17" font-weight="600" text-anchor="start" fill="#89adae">480 × 640    /    120 Hz    /    17 DECKS</text>
+<text x="978" y="1921" font-size="17" font-weight="700" text-anchor="end" fill="#92dfca">TIDEWELL     •     1.0</text>
+</g></svg>

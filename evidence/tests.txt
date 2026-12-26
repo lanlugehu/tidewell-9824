@@ -1,0 +1,69 @@
+TIDEWELL / #00995
+Windows_NT 10.0.26300 x64
+Working directory: 03-reference
+
+$ node --version
+v26.13.1
+[exit 0]
+
+$ node tests/lift.cjs
+{
+  "ref": [
+    360,
+    312,
+    360,
+    408,
+    360
+  ],
+  "upward": "passed through",
+  "downward": "hit at 0.5",
+  "rates": [
+    30,
+    60,
+    120
+  ],
+  "k": 960,
+  "landing": [
+    [
+      248,
+      0.293538,
+      365.0174
+    ]
+  ],
+  "peak": 196.4028,
+  "deviation": 0,
+  "end": {
+    "y": 360.0000000000001,
+    "v": 0,
+    "on": true
+  }
+}
+[exit 0]
+
+$ node tests/verify.cjs
+PASS level | 17 decks / lifts 3,7,13 / gates 4,10 / exit 16 / JSON matches
+PASS 30 Hz | frames=701 steps=2803 time=23.358s jumps=16 gates=838,1914 falls=0 win=true
+PASS 60 Hz | frames=1402 steps=2803 time=23.358s jumps=16 gates=838,1914 falls=0 win=true
+PASS 120 Hz | frames=2803 steps=2803 time=23.358s jumps=16 gates=838,1914 falls=0 win=true
+PASS trajectory | all 2803 steps identical / camera in [-104,992] / lift ticks=193,202,106 max foot error=0 px
+PASS one-way decks | upward pass / first downward intersection 0.5 / jump detaches
+PASS locked | exit tick=2804 gates=0 locked=true return=4 then gates=1
+PASS skipA | exit tick=2803 gates=2 locked=true return=4 then gates=3
+PASS skipB | exit tick=2803 gates=1 locked=true return=10 then gates=3
+PASS valve latch | one event / 90 px relief / 60 ticks of base pause
+PASS respawn | tick=956 deck=0 clearance=154 gates=0 next jump=true
+PASS respawn | tick=4219 deck=4 clearance=154 gates=1 next jump=true
+PASS respawn | tick=5490 deck=10 clearance=154 gates=3 next jump=true
+PASS controls | 720 tide samples / held jump produces one impulse / no early return
+PASS evidence | run.csv and events.json match live simulation
+ALL CHECKS PASSED
+[exit 0]
+
+$ node tests/input.cjs
+PASS input | local script order / no remote assets / multi-pointer masks 6,2,0,1,0
+PASS adapter | language / pause / resume / blur / hidden / restart / demo takeover at step 4
+[exit 0]
+
+$ node tests/negative.cjs
+PASS negative controls | baseline exit=0 / period 360 exit=1 / gravity 900 exit=1 / both AssertionError
+[exit 0]
